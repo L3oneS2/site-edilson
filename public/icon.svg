@@ -1,0 +1,16 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="geGrad" x1="0" y1="0" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d4ed8" />
+      <stop offset="1" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="160" height="160" rx="36" fill="url(#geGrad)" />
+  <rect x="10" y="10" width="160" height="160" rx="36" stroke="rgba(255,255,255,0.18)" stroke-width="2" />
+  <g fill="white">
+    <path d="M56 104c0 11.6 8.7 20 21.2 20 9.5 0 17.3-4.4 20.4-11.7h-14c-1.6 1.6-3.9 2.5-6.7 2.5-5.6 0-9.5-3.7-10-9.4h31.6c.2-1.2.3-2.5.3-3.9 0-15.5-10.2-26.5-25.3-26.5C66.4 76 56 87.2 56 104Zm10.9-6.6c.8-6.2 4.8-10.3 10.7-10.3 6.2 0 10.2 3.9 10.8 10.3H66.9Z" />
+  </g>
+  <text x="90" y="112" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="54" font-weight="800" fill="white" letter-spacing="1">
+    GE
+  </text>
+</svg>

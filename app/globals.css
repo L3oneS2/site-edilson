@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Light theme */
+  --background: oklch(0.98 0.002 260);
+  --foreground: oklch(0.15 0.02 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.02 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.02 260);
+  --primary: oklch(0.55 0.20 250);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.95 0.005 260);
+  --secondary-foreground: oklch(0.25 0.02 260);
+  --muted: oklch(0.92 0.005 260);
+  --muted-foreground: oklch(0.38 0.03 260);
+  --accent: oklch(0.80 0.14 70);
+  --accent-foreground: oklch(0.15 0.02 70);
+  
+  /* Sections */
+  --section-white: oklch(1 0 0);
+  --section-light: oklch(0.97 0.003 260);
+  --section-soft: oklch(0.94 0.005 260);
+  --section-dark: oklch(0.18 0.015 260);
+  
+  /* Company colors */
+  --rhema: oklch(0.58 0.18 235);
+  --rhema-light: oklch(0.94 0.03 235);
+  --rhema-soft: oklch(0.97 0.015 235);
+  --rhema-text: oklch(0.30 0.10 235);
+  
+  --mult: oklch(0.55 0.16 150);
+  --mult-light: oklch(0.94 0.03 150);
+  --mult-soft: oklch(0.97 0.015 150);
+  --mult-text: oklch(0.30 0.10 150);
+  
+  --gescon: oklch(0.52 0.14 165);
+  --gescon-light: oklch(0.94 0.025 165);
+  --gescon-soft: oklch(0.97 0.012 165);
+  --gescon-text: oklch(0.30 0.08 165);
+  
+  /* Other */
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.88 0.005 260);
+  --input: oklch(0.95 0.003 260);
+  --ring: oklch(0.55 0.18 235);
+  
+  /* Charts */
+  --chart-1: oklch(0.58 0.18 235);
+  --chart-2: oklch(0.55 0.16 150);
+  --chart-3: oklch(0.52 0.14 165);
+  --chart-4: oklch(0.80 0.14 70);
+  --chart-5: oklch(0.60 0.10 30);
+  
+  --radius: 0.75rem;
+}
+
+/* Dark theme overrides */
+.dark {
+  --background: oklch(0.12 0.015 260);
+  --foreground: oklch(0.95 0.01 260);
+  --card: oklch(0.15 0.01 260);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.15 0.01 260);
+  --popover-foreground: oklch(0.95 0 0);
+  --secondary: oklch(0.20 0.01 260);
+  --secondary-foreground: oklch(0.85 0 0);
+  --muted: oklch(0.22 0.01 260);
+  --muted-foreground: oklch(0.65 0 0);
+  --border: oklch(0.25 0.01 260);
+  --input: oklch(0.20 0.01 260);
+}
+
+@theme {
+  /* Fonts */
+  --font-sans: 'Geist Sans', 'Geist Fallback', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', ui-monospace, monospace;
+  
+  /* Core colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  /* Custom colors */
+  --color-rhema: var(--rhema);
+  --color-rhema-light: var(--rhema-light);
+  --color-rhema-soft: var(--rhema-soft);
+  --color-rhema-text: var(--rhema-text);
+  --color-mult: var(--mult);
+  --color-mult-light: var(--mult-light);
+  --color-mult-soft: var(--mult-soft);
+  --color-mult-text: var(--mult-text);
+  --color-gescon: var(--gescon);
+  --color-gescon-light: var(--gescon-light);
+  --color-gescon-soft: var(--gescon-soft);
+  --color-gescon-text: var(--gescon-text);
+  
+  /* Sections */
+  --color-section-white: var(--section-white);
+  --color-section-light: var(--section-light);
+  --color-section-soft: var(--section-soft);
+  --color-section-dark: var(--section-dark);
+  
+  /* Charts */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+@layer base {
+  :root {
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    border-color: var(--border);
+  }
+  
+  body {
+    color: var(--foreground);
+    background-color: var(--background);
+    font-family: var(--font-sans);
+  }
+
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  
+  .glass {
+    backdrop-filter: blur(20px);
+    background: hsl(var(--card) / 0.8);
+    border: 1px solid hsl(var(--border) / 0.5);
+    box-shadow: 0 25px 50px -12px hsl(var(--card) / 0.25);
+  }
+}
